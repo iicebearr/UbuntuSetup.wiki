@@ -1,4 +1,4 @@
-# Ubuntu Setup
+# Setup
 This is how a set up my Ubuntu 20.04.
 
 ## General Software Update
