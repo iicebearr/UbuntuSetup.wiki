@@ -1,5 +1,5 @@
 # Installation
-I installed Ubuntu 20.04 on an external SSD with the following steps.
+This is how I installed Ubuntu 20.04 on an external SSD.
 
 ## Step 0. Preparation
 What you will need (What I used):
