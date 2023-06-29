@@ -7,7 +7,8 @@ What you will need (What I used):
 * Windows Desktop/Laptop (LG Gram)
 * SSD drive (WD My Passport SSD 1TB)
 
-## Step 1. [Create a bootable Ubuntu 20.04 LTS USB drive](https://www.howtogeek.com/1261/create-a-bootable-ubuntu-usb-flash-drive-the-easy-way/)
+## Step 1. Create a bootable Ubuntu 20.04 LTS USB drive
+Reference: [How to Create a Bootable Linux USB Flash Drive, the Easy Way](https://www.howtogeek.com/1261/create-a-bootable-ubuntu-usb-flash-drive-the-easy-way/)
 1. Download an ISO file of the version of Ubuntu you want from [Ubuntu’s download page](https://www.ubuntu.com/download/desktop).
 2. Download [Rufus](https://rufus.ie/en/) and run it on your Windows PC.
 3. Connect the USB drive and select it in the Device box in Rufus.
