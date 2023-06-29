@@ -14,10 +14,12 @@ This is how a set up my Ubuntu 20.04.
 
 ## Korean Keyboard
 * [iBus](https://shanepark.tistory.com/231)
+
+# Todo
+## KakaoTalk
+* [KakaoTalk on Ububtu](https://shanepark.tistory.com/328)
+## Korean Keyboard
 * [KIME](https://shanepark.tistory.com/318)
-
-## [KakaoTalk](https://shanepark.tistory.com/328)
-
 
 
 
